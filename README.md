@@ -259,3 +259,10 @@ Je développe progressivement un portfolio de projets orientés analyse de donn�
 🔗 LinkedIn : https://www.linkedin.com/in/ousmane-dembele-16381b290/
 
 🔗 GitHub : https://github.com/ousdem94-crypto/sql-sales-dashboard
+
+---
+## 📚 Autres projets
+
+Retrouvez l'ensemble de mes projets d'analyse de données dans mon portfolio GitHub :
+
+🔗 https://github.com/ousdem94-crypto/sql-data-analytics-portfolio
