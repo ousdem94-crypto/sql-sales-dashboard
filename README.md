@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Images/sql-sales-dashboard-banner.png" alt="SQL Sales Dashboard Banner" width="100%">
+</p>
+
 # 📊 SQL Sales Dashboard
 
 ![Database](https://img.shields.io/badge/Database-MySQL-blue)
