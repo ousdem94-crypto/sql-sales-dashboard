@@ -266,3 +266,6 @@ Je développe progressivement un portfolio de projets orientés analyse de donn�
 Retrouvez l'ensemble de mes projets d'analyse de données dans mon portfolio GitHub :
 
 🔗 https://github.com/ousdem94-crypto/sql-data-analytics-portfolio
+---
+
+> Dernière mise à jour : 30 juillet 2026
