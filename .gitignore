@@ -1,0 +1,36 @@
+# SQL Sales Dashboard
+# Fichiers ignorés par Git
+
+# ===========================
+# Système d'exploitation
+# ===========================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# ===========================
+# Éditeurs de code
+# ===========================
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains (IntelliJ, DataGrip, etc.)
+.idea/
+
+# ===========================
+# Journaux
+# ===========================
+
+*.log
+
+# ===========================
+# Fichiers temporaires
+# ===========================
+
+*.tmp
+*.temp
